@@ -29,3 +29,10 @@ Generating 2013:
 I started working with a file that started with departures on January 1st, 2013. The top of the notebook is mostly just set up. Hard coding in scheduled departure times, and writing some of the methods I will need. Then what I do is generate timestamps for 2013. I do this by seeing how many timestamps I can match using the `generate_timestamps` method. When it runs into some sort of discrepancy the loop breaks and it prints out a message. Usually the loop breaks when it runs into a holiday or something. What I have to do is call the `generate_timestamps` method starting at a different place in the `scheduled_departures_24h` list. This whole time I'm keeping a running total of all the timestamps I have so far. It takes a while but I eventually get to 2013!
 
 Generating dates after 2013:
+
+One amazing realization I had after spending a bunch of time generating 2013 timestamps was that the schedule really does not change much from season to season! This meant I could pretty much take the generated 2013 timestamps and use them to generate 2014 timestamps in a much faster way. This is where the `generate_more_timestamps` method comes into play.
+
+There are still occasionally issues with erroneous entries. These entries need to be removed from that data set then I try and generate more timestamps again. Also, the schedule does eventually change. For example in 2018 we see how I hard coded in all the new departure times.
+
+#### Things to Note
+* Writing this I am realizing that `generate_timestamps` and `generate_more_timestamps` both do essentially the same thing. The `generate_more_timestamps` could also be used to generate 2013 departures as all of the 2013 departures represented as strings are turned into python datetime objects.

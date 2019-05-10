@@ -22,3 +22,10 @@ Here is what some of the data looked with these timestamps (notice the `timestam
 | 2013-01-01 05:20:00 | Bainbridge         | Colman           | 20:00.0             | 19:01.0          | 49:40.0        | 30.0         
 | 2013-01-01 06:20:00 | Bainbridge         |                  | 20:00.0             |                  |                |              
 | 2013-01-01 07:05:00 | Bainbridge         |                  | 05:00.0             | 06:16.0          |                |              
+
+#### The code in the Notebook
+Generating 2013:
+
+I started working with a file that started with departures on January 1st, 2013. The top of the notebook is mostly just set up. Hard coding in scheduled departure times, and writing some of the methods I will need. Then what I do is generate timestamps for 2013. I do this by seeing how many timestamps I can match using the `generate_timestamps` method. When it runs into some sort of discrepancy the loop breaks and it prints out a message. Usually the loop breaks when it runs into a holiday or something. What I have to do is call the `generate_timestamps` method starting at a different place in the `scheduled_departures_24h` list. This whole time I'm keeping a running total of all the timestamps I have so far. It takes a while but I eventually get to 2013!
+
+Generating dates after 2013:

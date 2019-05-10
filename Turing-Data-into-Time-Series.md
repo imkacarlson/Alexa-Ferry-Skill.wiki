@@ -35,4 +35,4 @@ One amazing realization I had after spending a bunch of time generating 2013 tim
 There are still occasionally issues with erroneous entries. These entries need to be removed from that data set then I try and generate more timestamps again. Also, the schedule does eventually change. For example in 2018 we see how I hard coded in all the new departure times.
 
 #### Things to Note
-* Writing this I am realizing that `generate_timestamps` and `generate_more_timestamps` both do essentially the same thing. The `generate_more_timestamps` could also be used to generate 2013 departures as all of the 2013 departures represented as strings are turned into python datetime objects.
+* Writing this I am realizing that `generate_timestamps` and `generate_more_timestamps` both do essentially the same thing. The `generate_more_timestamps` could also be used to generate 2013 departures as all of the 2013 departures represented as strings are turned into python `datetime` objects.

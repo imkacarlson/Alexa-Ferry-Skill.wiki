@@ -13,7 +13,7 @@ Key features:
 ## ferry-skill-lambda
 This is the main lamdba handler for the Alexa Skill. When the user makes a request the Alexa Skill Kit has the internal tools necessary to parse what the user is saying then I just need to point the requests to the right place. Depending on what the user asked different method will be invoked here and different information will be returned.
 
-The `main_handler` is at the bottom then the `on_intent` method invokes different methods based off of the users request.
+The `main_handler` is at the bottom then the `on_intent` method invokes different methods based off of the user's request.
 
 I got this template from https://github.com/KeithGalli/Alexa-Python while watching [this tutorial video](https://www.youtube.com/watch?v=sj7NqS7yytw). Thank you to a fellow Keith!
 

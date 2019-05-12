@@ -39,3 +39,15 @@ These are the utterances I made for this intent:
 * what is the future trend of the ferry
 * on average how late will the boat be over the next few hours
 * on average how late will the ferry be over the next few hours
+
+## `Bainbridge_Terminal_Status` intent
+This intent is directed to the `get_bainbridge_terminal_status_response()` method in the ferry-skill lambda function. It returns information about where the ferry is now in relation to the Bainbridge terminal using the WSF Vessels API.
+
+These are the utterances I made for this intent:
+* Bainbridge terminal status update
+* what is happening at the bainbridge dock
+* give me a bainbridge status update thanks
+* give me a bainbridge status update please
+* give me a bainbridge status update
+* bainbridge status update
+* what is the status of the bainbridge terminal

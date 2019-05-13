@@ -18,6 +18,9 @@ The `main_handler` is at the bottom then the `on_intent` method invokes differen
 I got this template from https://github.com/KeithGalli/Alexa-Python while watching [this tutorial video](https://www.youtube.com/watch?v=sj7NqS7yytw). Thank you to a fellow Keith!
 
 ## make-predictions-lambda
+This lambda function also uses a departure file stored in S3 to return a string with info about the next departures or departure. This should work for any number of departures but that has not been tested heavily yet. 
+
+Every time the user asks for a departure that wraps into a new day, predictions for that day are made and saved to S3. This makes things slow and could certainly be improved upon.
 
 ## next-departures-lambda
 This lambda function uses a departure file stored in S3 to return a string with info about the next departures or departure. _The code to create this "departure file" is in the Retrieve-Schedule directory within the [project repository](https://github.com/imkacarlson/Alexa-Ferry-Skill)._
